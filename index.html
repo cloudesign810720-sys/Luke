@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人天賦潛能與決策模型 (Light Minimalist Edition)</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mono: {
+              white: '#ffffff',
+              bg: '#fafafa',
+              black: '#000000',
+              border: '#000000',
+              lightborder: '#e5e5e5',
+              text: '#171717',
+              muted: '#525252',
+              darkmuted: '#737373'
+            }
+          },
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* 極簡白底黑字滾動條 */
+    ::-webkit-scrollbar {
+      width: 5px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ffffff;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #000000;
+    }
+  </style>
+</head>
+<body class="bg-white text-mono-text font-sans antialiased selection:bg-black selection:text-white min-h-screen flex flex-col justify-between">
+
+  <!-- 頂部極簡白底導覽列 -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-2 border-black">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <span class="w-2.5 h-2.5 bg-black"></span>
+        <span class="font-mono text-xs tracking-widest text-black uppercase font-bold">TALENT MODEL v2.0</span>
+      </div>
+      <nav class="hidden md:flex space-x-6 text-xs tracking-wider text-mono-muted font-mono">
+        <a href="#core" class="hover:text-black font-semibold transition-colors">01.CORE</a>
+        <a href="#talent" class="hover:text-black font-semibold transition-colors">02.TALENT</a>
+        <a href="#hedgehog" class="hover:text-black font-semibold transition-colors">03.HEDGEHOG</a>
+        <a href="#risks" class="hover:text-black font-semibold transition-colors">04.RISKS</a>
+        <a href="#blueprint" class="hover:text-black font-semibold transition-colors">05.BLUEPRINT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-12 space-y-16 flex-grow">
+
+    <!-- 主標題區塊 -->
+    <section class="space-y-4 pt-4">
+      <div class="inline-block px-3 py-1 bg-black text-white font-mono text-xs tracking-widest uppercase font-bold">
+        PERSONAL TALENT & POTENTIAL MODEL
+      </div>
+      <h1 class="text-4xl md:text-5xl font-black text-black tracking-tight leading-tight">
+        個人天賦潛能與決策模型
+      </h1>
+      <p class="text-base md:text-lg text-mono-muted max-w-3xl font-normal leading-relaxed">
+        白底黑字極簡版：根據個人思考迴圈、價值排序與復原機制所建構的動態天賦分析報告。
+      </p>
+    </section>
+
+    <!-- 定位卡片 Hero Card -->
+    <section id="core" class="bg-white border-2 border-black p-8 rounded-none space-y-4">
+      <div class="text-xs font-mono text-mono-muted uppercase tracking-widest font-bold">Core Identity V2 · 核心定位</div>
+      <h2 class="text-2xl md:text-3xl font-black text-black leading-snug">
+        「以建立判斷模型為核心，透過持續修正模型，在快速變化的世界中找到方向，並把這份能力轉化成自己與身邊人的幸福。」
+      </h2>
+      <p class="text-mono-muted text-sm md:text-base leading-relaxed border-t-2 border-mono-lightborder pt-4">
+        不是受限於單一職稱或專業領域，而是具備跨界整合與高度動態適應能力的「未來方向引導者與策略型人才」。
+      </p>
+    </section>
+
+    <!-- 01 核心驅動與利他價值 -->
+    <section class="space-y-6">
+      <div class="flex items-center space-x-3 border-b-2 border-black pb-3">
+        <span class="font-mono text-black text-lg font-black">01</span>
+        <h2 class="text-xl font-bold text-black uppercase tracking-wider">核心驅動與利他價值 (Core Drive)</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-mono-bg border border-black p-6 space-y-2">
+          <div class="text-black font-mono text-xs uppercase tracking-wider font-bold">CORE DRIVE</div>
+          <h3 class="text-lg font-bold text-black">降低不確定性，找到正確方向</h3>
+          <p class="text-mono-muted text-sm leading-relaxed">
+            驅使你探索與學習的關鍵並非財富或名聲，而是透過邏輯與模型降低風險與模糊感，為自己與重要的人找到明確可行的路徑。
+          </p>
+        </div>
+
+        <div class="bg-mono-bg border border-black p-6 space-y-2">
+          <div class="text-black font-mono text-xs uppercase tracking-wider font-bold">ALTRUISM</div>
+          <h3 class="text-lg font-bold text-black">讓重要的人少一些負擔</h3>
+          <p class="text-mono-muted text-sm leading-relaxed">
+            不需要成名或被銘記。你的出發點是幫助身邊的人減少煩惱，讓他們能有更多自由與時間去做自己想做的事。
+          </p>
+        </div>
+      </div>
+
+      <!-- 引言 -->
+      <blockquote class="border-l-4 border-black bg-mono-bg p-5 text-black italic text-sm md:text-base font-medium">
+        「我沒有想要留下什麼，我不需要因此成名，我只在乎我幫助過的人能記得就好。」
+      </blockquote>
+    </section>
+
+    <!-- 02 底層真正天賦 -->
+    <section id="talent" class="space-y-6">
+      <div class="flex items-center space-x-3 border-b-2 border-black pb-3">
+        <span class="font-mono text-black text-lg font-black">02</span>
+        <h2 class="text-xl font-bold text-black uppercase tracking-wider">底層核心天賦 (True Talents)</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- 天賦一 -->
+        <div class="bg-white border-2 border-black p-6 space-y-6">
+          <div class="space-y-2">
+            <span class="text-xs font-mono text-mono-muted uppercase tracking-wider font-bold">TALENT 01</span>
+            <h3 class="text-xl font-bold text-black">建立判斷模型 (Model Building)</h3>
+            <p class="text-mono-muted text-sm leading-relaxed">
+              習慣性地建構可迭代的變數模型。面對事物時，持續追問：為什麼？哪些因素影響？變數是什麼？條件改變時模型如何修正？
+            </p>
+          </div>
+
+          <!-- 流程圖 -->
+          <div class="pt-4 border-t border-mono-lightborder">
+            <div class="text-xs font-mono text-mono-darkmuted mb-3 uppercase tracking-widest font-bold">Decision Process Loop</div>
+            <div class="flex flex-wrap gap-2 items-center font-mono">
+              <span class="px-2.5 py-1 bg-black text-white font-bold text-xs">觀察世界</span>
+              <span class="text-black font-bold text-xs">→</span>
+              <span class="px-2.5 py-1 bg-black text-white font-bold text-xs">發現趨勢</span>
+              <span class="text-black font-bold text-xs">→</span>
+              <span class="px-2.5 py-1 bg-black text-white font-bold text-xs">形成假設</span>
+              <span class="text-black font-bold text-xs">→</span>
+              <span class="px-2.5 py-1 bg-black text-white font-bold text-xs">邏輯驗證</span>
+              <span class="text-black font-bold text-xs">→</span>
+              <span class="px-2.5 py-1 bg-black text-white font-bold text-xs">請教專家</span>
+              <span class="text-black font-bold text-xs">→</span>
+              <span class="px-2.5 py-1 bg-black text-white font-bold text-xs">修正模型</span>
+              <span class="text-black font-bold text-xs">→</span>
+              <span class="px-3 py-1 bg-black text-white font-black text-xs border border-black">做決策</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 天賦二 -->
+        <div class="bg-white border-2 border-black p-6 space-y-3">
+          <span class="text-xs font-mono text-mono-muted uppercase tracking-wider font-bold">TALENT 02</span>
+          <h3 class="text-xl font-bold text-black">快速重建方向 (Recovery Pattern)</h3>
+          <p class="text-mono-muted text-sm leading-relaxed">
+            擁有極罕見的「無沉沒成本思考」。遭遇障礙時，迅速將其視為經驗與警惕，並彈性切換路徑。你執著的是<strong>終極目的</strong>，而不是<strong>工具或方法</strong>。
+          </p>
+          <div class="p-3 bg-mono-bg border border-black font-mono text-xs text-mono-muted">
+            <span class="text-black font-bold">RECOVERY FLOW:</span> 目的不變 → A路不通換 B → B路不通換 C → 保持前進
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 刺蝟原則與角色定位 -->
+    <section id="hedgehog" class="space-y-6">
+      <div class="flex items-center space-x-3 border-b-2 border-black pb-3">
+        <span class="font-mono text-black text-lg font-black">03</span>
+        <h2 class="text-xl font-bold text-black uppercase tracking-wider">刺蝟原則與定位 (Hedgehog Concept)</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-mono-bg border border-black p-5 space-y-2">
+          <div class="text-xs font-mono text-black font-bold">01 / PASSION</div>
+          <h3 class="text-base font-bold text-black">理解未來的變化</h3>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            被「重要的變化」吸引（如科技、AI、新能源、商業模式），而非拘泥於單一傳統學科。
+          </p>
+        </div>
+
+        <div class="bg-mono-bg border border-black p-5 space-y-2">
+          <div class="text-xs font-mono text-black font-bold">02 / SKILL</div>
+          <h3 class="text-base font-bold text-black">混亂中看清方向</h3>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            具備極高的資訊過濾能力，且極度願意「根據事實修正自己的判斷」，展現優異的成長特質。
+          </p>
+        </div>
+
+        <div class="bg-mono-bg border border-black p-5 space-y-2">
+          <div class="text-xs font-mono text-black font-bold">03 / VALUE</div>
+          <h3 class="text-base font-bold text-black">高品質判斷輸出</h3>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            可用於投資決策、企業策略、產品定位、趨勢研究與長期資產配置等高度需要決策價值的領域。
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white border-2 border-black p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+        <div>
+          <div class="text-black font-bold text-lg">跨領域整合者 (Cross-Disciplinary Integrator)</div>
+          <div class="text-mono-muted text-xs">畫畫、投資、AI、設計都是載體，真正的核心是持續進化你的「判斷模型」。</div>
+        </div>
+        <span class="px-3 py-1 bg-black text-white font-mono text-xs font-bold whitespace-nowrap uppercase">POSITIONING</span>
+      </div>
+    </section>
+
+    <!-- 04 潛在風險與提醒 -->
+    <section id="risks" class="space-y-6">
+      <div class="flex items-center space-x-3 border-b-2 border-black pb-3">
+        <span class="font-mono text-black text-lg font-black">04</span>
+        <h2 class="text-xl font-bold text-black uppercase tracking-wider">潛在風險與盲點提醒 (Risk Assessment)</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white border border-black p-5 space-y-2">
+          <div class="text-black font-mono text-xs font-bold">[!] 研究過度而輸出不足</div>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            因為研究與吸收知識本身極具樂趣，容易沉浸在輸入階段，導致累積龐大想法卻缺乏具體成果。
+          </p>
+        </div>
+
+        <div class="bg-white border border-black p-5 space-y-2">
+          <div class="text-black font-mono text-xs font-bold">[!] 過度確認，錯過時機</div>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            為了追求方向的高度確定性，可能陷入「再確認、再修正」的循環，反而錯過了最佳執行時機。
+          </p>
+        </div>
+
+        <div class="bg-white border border-black p-5 space-y-2">
+          <div class="text-black font-mono text-xs font-bold">[!] 門檻過低，過早離場</div>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            果斷切換跑道是優勢，但若切換門檻太低，可能會在某些需要長期耕耘才能突破「平台期」的優質項目上過早放棄。
+          </p>
+        </div>
+
+        <div class="bg-white border border-black p-5 space-y-2">
+          <div class="text-black font-mono text-xs font-bold">[!] 缺乏系統，經驗未累積</div>
+          <p class="text-mono-muted text-xs leading-relaxed">
+            若沒有建立文字化或系統化的決策日誌，思考經驗容易停留在腦中直覺，難以進行標準化的複盤與迭代。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 三層式人生藍圖 -->
+    <section id="blueprint" class="space-y-6">
+      <div class="flex items-center space-x-3 border-b-2 border-black pb-3">
+        <span class="font-mono text-black text-lg font-black">05</span>
+        <h2 class="text-xl font-bold text-black uppercase tracking-wider">三層式人生經營藍圖 (Action Blueprint)</h2>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-mono-bg border border-black p-6 flex flex-col md:flex-row items-start md:items-center gap-6">
+          <div class="w-10 h-10 bg-black text-white flex items-center justify-center font-mono font-bold shrink-0">01</div>
+          <div class="space-y-1">
+            <h3 class="text-base font-bold text-black">第一層：建立判斷能力（終身主軸）</h3>
+            <p class="text-mono-muted text-xs leading-relaxed">
+              持續深入研究產業、科技、商業與人性。把每次投資或決策都當成驗證模型的實驗場，終身修練洞察力。
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-mono-bg border border-black p-6 flex flex-col md:flex-row items-start md:items-center gap-6">
+          <div class="w-10 h-10 bg-black text-white flex items-center justify-center font-mono font-bold shrink-0">02</div>
+          <div class="space-y-1">
+            <h3 class="text-base font-bold text-black">第二層：建立輸出系統（知識資產化）</h3>
+            <p class="text-mono-muted text-xs leading-relaxed">
+              建立固定的決策日誌、趨勢研究筆記與年度事後驗證（Post-Mortem），記錄每次假設與結果，讓思考成為可累積的無形資產。
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-mono-bg border border-black p-6 flex flex-col md:flex-row items-start md:items-center gap-6">
+          <div class="w-10 h-10 bg-black text-white flex items-center justify-center font-mono font-bold shrink-0">03</div>
+          <div class="space-y-1">
+            <h3 class="text-base font-bold text-black">第三層：建立實質影響力（賦能他人）</h3>
+            <p class="text-mono-muted text-xs leading-relaxed">
+              不為成名，而是透過分享高品質的判斷與方向指引，協助身邊的人減少決策負擔與焦慮，實現你的利他初心。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t-2 border-black py-8 bg-white">
+    <div class="max-w-5xl mx-auto px-6 text-center text-xs text-mono-darkmuted space-y-1 font-mono">
+      <p>© PERSONAL TALENT & POTENTIAL FRAMEWORK</p>
+      <p>LIGHT MONOCHROME EDITION</p>
+    </div>
+  </footer>
+
+</body>
+</html>
